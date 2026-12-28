@@ -1,0 +1,7 @@
+1.pip install opencv-contrib-python
+
+2.cd "folder projek"
+
+3.python app.py
+
+
